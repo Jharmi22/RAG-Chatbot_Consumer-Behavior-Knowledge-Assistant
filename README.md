@@ -10,4 +10,5 @@ Ruang lingkup yang dibahas:
 - Perilaku pembelian impulsif.
 - Lima tahap proses pengambilan keputusan pembelian.
 - Faktor internal yang memengaruhi keputusan, jenis dan peran konsumen.
+
 Sumber: Wikipedia Indonesia, artikel Perilaku konsumen (https://id.wikipedia.org/wiki/Perilaku_konsumen)
